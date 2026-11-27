@@ -9,7 +9,11 @@ I currently work at Zoetis Inc., Hyderabad, India. I am an active AI/ML research
 ### Recently active
 
 <!-- REPO-LIST:START -->
-*Repositories loading soon...*
+<p align="center"><a href="https://github.com/saadfaheem07/neetcode-submissions"><strong>neetcode-submissions</strong></a> — My NeetCode.io problem submissions</p>
+<p align="center"><a href="https://github.com/saadfaheem07/CloudBox"><strong>CloudBox</strong></a> — No description yet.</p>
+<p align="center"><a href="https://github.com/saadfaheem07/rag-qa-system"><strong>rag-qa-system</strong></a> — No description yet.</p>
+<p align="center"><a href="https://github.com/saadfaheem07/reliability-dashboard"><strong>reliability-dashboard</strong></a> — No description yet.</p>
+<p align="center"><a href="https://github.com/saadfaheem07/NLP-Code-Analyzer"><strong>NLP-Code-Analyzer</strong></a> — No description yet.</p>
 <!-- REPO-LIST:END -->
 
 </div>
